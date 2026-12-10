@@ -1,36 +1,29 @@
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us7.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201566 | 23ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us8.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201567 | 23ms
-trojan://OcxQQbblgRmqwNzMVxFhGs7Q@starlink-us10.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA | 25ms
-trojan://MxVP5vREzh_ugO-cdR8F7udW@starlink-us2.6send.com:443?security=tls&sni=www.cloudflare.com#[888][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-07][2026-12-07 04:56] | 26ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us9.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201568 | 35ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us6.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201565 | 42ms
-trojan://0e681470-6845-11f1-8364-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&amp;security=tls&amp;insecure=0&amp;host=usa.test3.net&amp;type=ws&amp;allowInsecure=0&amp;sni=usa.test3.net#[192][US][0][TROJAN][None][prrofile_purple][2026-06-14][2026-12-07 04:56] | 51ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us5.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201564 | 67ms
-trojan://jdKAsg6qEbypIQ7JZv6QAGXZ@starlink-jp1.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231 | 113ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-jp8.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20245 | 124ms
-trojan://G56238Q0EQESm3j5LFzql2DR@starlink-jp7.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN | 127ms
-trojan://NJpH2C2BFTiRi56XH3yc-OMc@starlink-jp6.1card.cc:443?security=tls&sni=www.cloudflare.com#[890][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-07][2026-12-07 04:56] | 129ms
-trojan://OcxQQbblgRmqwNzMVxFhGs7Q@starlink-jp2.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA | 138ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr4.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20111 | 139ms
-trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443/?type=tcp&security=tls&sni=Speedtest.net#%F0%9F%87%B3%F0%9F%87%B1NL-51.158.146.183-8278 | 140ms
-trojan://8fVr86nm9w_ckC3pD6c0oBvjmp8nZnwZ@138.124.245.62:2084?type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%200297 | 141ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr2.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20109 | 143ms
-trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-kr1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20067 | 146ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-fr1.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20180 | 147ms
-trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-fr2.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20145 | 148ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr3.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20110 | 149ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-de1.251313.xyz:443?security=tls&sni=www.cloudflare.com#[248][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-07][2026-12-07 04:56] | 153ms
-trojan://SoftNetConnect@83.228.224.161:443?security=reality&sni=www.yahoo.com&fp=chrome&pbk=lnP3zaTgKpFJpC8IYOJZUuAedJghDQPowXJp5diOzQA&sid=141b14d8&spx=%2F&type=xhttp&path=%2F&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20041 | 157ms
-trojan://bkod2kzcke1rgm5u@56.228.1.76:8054?fp=chrome&pbk=T9l8xlAjRTy72m7bbShqA5NoTFCowLSlKvmhJ0vPNCA&security=reality&sid=1598c008351ca0&sni=buckeye-retail-website.amazon.com&spx=%2F789d15394eb3cda&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20053 | 159ms
-trojan://Masir_Sefid@188.213.130.212:443?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=%2FzyKRb3NaP9Ee0j4&type=tcp&sni=store.steampowered.com&sid=6ced01fc4aa417#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20039 | 160ms
-trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp5.1card.cc:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20170 | 166ms
-trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-it1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20041 | 167ms
-trojan://224KGDpajJ8B4SYqxtC-lfh2@starlink-ch.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%A8%F0%9F%87%AD%20%E7%91%9E%E5%A3%AB%20%7C%20CHE | 170ms
-trojan://G56238Q0EQESm3j5LFzql2DR@starlink-sg7.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%AC%20%E6%96%B0%E5%8A%A0%E5%9D%A1%20%7C%20SGP | 217ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-in1.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20014 | 239ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-sg8.6send.com:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20238 | 244ms
-trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-in2.251313.xyz:9009?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20015 | 245ms
-trojan://224KGDpajJ8B4SYqxtC-lfh2@starlink-sg1.6send.com:14443?security=tls&sni=www.cloudflare.com#[222][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-07][2026-12-07 04:56] | 249ms
-trojan://0b7fc399b9c54d3fa58c441063c81f40@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=3a3614b0&sni=dl.google.com&spx=%2Fed0c642e711b87b#%F0%9F%87%AB%F0%9F%87%B7%20France%20176 | 373ms
-trojan://pu0149u56dhl4t43@shop.raadshop.bond:8447?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&mode=auto&path=%2F1d236330ba&pbk=XriFROPBSExFRv1woiPKt6tmBn1AW8UPSVnk6jqG1Rk&security=reality&sid=5200238f5ec02cd0&sni=dl.google.com&spx=%2Ff87520c3783261d&type=xhttp&x_padding_bytes=100-1000#@OutlineReleasedKey | 514ms
-trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@www.speedtest.net:80/?type=tcp&security=tls#20ms
+trojan://0e681470-6845-11f1-8364-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&amp;security=tls&amp;insecure=0&amp;host=usa.test3.net&amp;type=ws&amp;allowInsecure=0&amp;sni=usa.test3.net#[170][US][0][TROJAN][None][prrofile_purple][2026-06-14][2026-12-10 11:51] | 29ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us9.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201476 | 72ms
+trojan://OcxQQbblgRmqwNzMVxFhGs7Q@starlink-us10.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201269 | 81ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us7.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201474 | 84ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us5.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201472 | 91ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us6.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201473 | 96ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us8.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201475 | 116ms
+trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443/?type=tcp&security=tls&sni=Speedtest.net#%F0%9F%87%B3%F0%9F%87%B1NL-51.158.146.183-8278 | 138ms
+trojan://jdKAsg6qEbypIQ7JZv6QAGXZ@starlink-jp1.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231 | 142ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-jp8.1card.cc:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20241 | 149ms
+trojan://G56238Q0EQESm3j5LFzql2DR@starlink-jp7.1card.cc:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20161 | 151ms
+trojan://SoftNetConnect@83.228.224.161:443?security=reality&sni=www.yahoo.com&fp=chrome&pbk=lnP3zaTgKpFJpC8IYOJZUuAedJghDQPowXJp5diOzQA&sid=141b14d8&spx=%2F&type=xhttp&path=%2F&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20042 | 162ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr3.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20111 | 171ms
+trojan://Masir_Sefid@188.213.130.212:443?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=%2FzyKRb3NaP9Ee0j4&type=tcp&sni=store.steampowered.com&sid=6ced01fc4aa417#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20040 | 172ms
+trojan://OcxQQbblgRmqwNzMVxFhGs7Q@starlink-jp2.1card.cc:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20162 | 175ms
+trojan://bkod2kzcke1rgm5u@56.228.1.76:8054?fp=chrome&pbk=T9l8xlAjRTy72m7bbShqA5NoTFCowLSlKvmhJ0vPNCA&security=reality&sid=1598c008351ca0&sni=buckeye-retail-website.amazon.com&spx=%2F789d15394eb3cda&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20053 | 180ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-fr1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20178 | 184ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr2.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20110 | 188ms
+trojan://G56238Q0EQESm3j5LFzql2DR@starlink-ch.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20026 | 189ms
+trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-it1.251313.xyz:443?sni=www.cloudflare.com&allowInsecure=1#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20042 | 189ms
+trojan://fozIZtH5Plx3_baKO2REFvHq@starlink-de1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%200434 | 198ms
+trojan://OcxQQbblgRmqwNzMVxFhGs7Q@starlink-sg7.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20115 | 211ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-sg8.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20209 | 215ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr4.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20112 | 216ms
+trojan://pu0149u56dhl4t43@shop.raadshop.bond:8447?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&mode=auto&path=%2F1d236330ba&pbk=XriFROPBSExFRv1woiPKt6tmBn1AW8UPSVnk6jqG1Rk&security=reality&sid=5200238f5ec02cd0&sni=dl.google.com&spx=%2Ff87520c3783261d&type=xhttp&x_padding_bytes=100-1000#@OutlineReleasedKey | 238ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-in2.251313.xyz:9009?security=tls&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20015 | 249ms
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-in1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20014 | 256ms
+trojan://0b7fc399b9c54d3fa58c441063c81f40@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=3a3614b0&sni=dl.google.com&spx=%2Fed0c642e711b87b#%F0%9F%87%AB%F0%9F%87%B7%20France%20175 | 367ms
+trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@www.speedtest.net:80/?type=tcp&security=tls#8ms
