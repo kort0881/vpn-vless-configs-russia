@@ -1,4 +1,20 @@
-vmess://ee716238-0808-4db5-a6be-145dab475114@216.106.187.137:443?encryption=auto&amp;host=avgobeat.org&amp;path=%2Flinkvws&amp;security=tls&amp;sni=avgobeat.org&amp;type=ws#%F0%9F%92%A08@oneclickvpnkeys | 149ms
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@149.7.16.228:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%91%8164@oneclickvpnkeys | 160ms
-vmess://533ae32c-5dda-11f1-a6eb-23a176880b5a@51.195.91.135:10000?encryption=auto&amp;path=%2Fvpnjantit&amp;security=none&amp;type=ws#5%20Asiatech%20@OpenSSTPVpn | 177ms
-vmess://3622fa34-2468-4335-be66-5befc20ddee0@91.99.72.205:285?alpn=h2%2Chttp%2F1.1&amp;encryption=auto&amp;host=scholar.google.com&amp;mode=auto&amp;path=%2F%3Fed%3D2560&amp;security=tls&amp;sni=asus-rogstrix.simproonline.biz.tr&amp;type=xhttp#%F0%9F%95%B9%EF%B8%8F36@oneclickvpnkeys | 179ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@149.7.16.228:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%F0%9F%91%8164@oneclickvpnkeys | 79ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@95.155.131.114:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#NL 🇳🇱 | @Raydikalx | A89197 | 89ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@167.17.64.54:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#FR 🇫🇷 | @Raydikalx | 9AAAB3 | 90ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@217.217.212.17:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#NL 🇳🇱 | @Raydikalx | 83AC06 | 91ms
+vmess://3622fa34-2468-4335-be66-5befc20ddee0@91.99.72.205:285?alpn=h2%2Chttp%2F1.1&amp;encryption=auto&amp;host=scholar.google.com&amp;mode=auto&amp;path=%2F%3Fed%3D2560&amp;security=tls&amp;sni=asus-rogstrix.simproonline.biz.tr&amp;type=xhttp#%F0%9F%95%B9%EF%B8%8F36@oneclickvpnkeys | 96ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@217.216.246.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#DE 🇩🇪 | @Raydikalx | 0E5CE0 | 97ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@178.208.178.6:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#US 🇺🇸 | @Raydikalx | E40BBF | 98ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@82.153.62.69:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#GB 🇬🇧 | @Raydikalx | DCFCE5 | 98ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@83.245.45.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#US 🇺🇸 | @Raydikalx | C2760E | 98ms
+vmess://533ae32c-5dda-11f1-a6eb-23a176880b5a@51.195.91.135:10000?encryption=auto&amp;path=%2Fvpnjantit&amp;security=none&amp;type=ws#5%20Asiatech%20@OpenSSTPVpn | 99ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@82.153.62.26:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#GB 🇬🇧 | @Raydikalx | 403CCE | 102ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@82.153.62.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#GB 🇬🇧 | @Raydikalx | 49B663 | 102ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@82.153.62.71:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#GB 🇬🇧 | @Raydikalx | A63AE8 | 107ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@154.47.19.226:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#AT 🇦🇹 | @Raydikalx | 2A0548 | 111ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@95.177.87.46:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#AT 🇦🇹 | @Raydikalx | 26112D | 111ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@95.177.87.46:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#AT 🇦🇹 | @Raydikalx | 7DE2E8 | 111ms
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@95.177.87.56:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#AT 🇦🇹 | @Raydikalx | 115764 | 115ms
+vmess://3622fa34-2468-4335-be66-5befc20ddee0@geforce-rtx.simproonline.biz.tr:285?alpn=h2,http/1.1&encryption=auto&host=scholar.google.com&mode=auto&path=/?ed=2560&security=tls&sni=asus-rogstrix.simproonline.biz.tr&type=xhttp#DE 🇩🇪 | @Raydikalx | 285168 | 117ms
+vmess://ee716238-0808-4db5-a6be-145dab475114@216.106.187.137:443?encryption=auto&amp;host=avgobeat.org&amp;path=%2Flinkvws&amp;security=tls&amp;sni=avgobeat.org&amp;type=ws#%F0%9F%92%A08@oneclickvpnkeys | 139ms
+vmess://1f265340-3210-4002-87ee-ffb0e90044fe@okmnqq.v2.cdn-source.com:16644?encryption=auto&host=0ad6635d204a8623fc22cffb2ba3190b.mobgslb.tbcache.com&path=/&security=none&type=ws#DE 🇩🇪 | @Raydikalx | B553B9 | 281ms
