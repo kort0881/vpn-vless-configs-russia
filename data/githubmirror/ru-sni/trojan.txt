@@ -1,14 +1,15 @@
-trojan://0e681470-6845-11f1-8364-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&amp;security=tls&amp;insecure=0&amp;host=usa.test3.net&amp;type=ws&amp;allowInsecure=0&amp;sni=usa.test3.net#[118][US][0][TROJAN][None][prrofile_purple][2026-06-14][2026-12-19 02:54] | 47ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@86.53.183.165:2053?sni=bing.com&allowInsecure=1#trojan-2188151925 | 85ms
-trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443/?type=tcp&security=tls&sni=Speedtest.net#%F0%9F%87%B3%F0%9F%87%B1NL-51.158.146.183-8278 | 99ms
-trojan://Masir_Sefid@188.213.130.212:443?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=%2FzyKRb3NaP9Ee0j4&type=tcp&sni=store.steampowered.com&sid=6ced01fc4aa417#4Kian-91c39fde46 | 102ms
-trojan://23a14a99710343dea1a1e511bcff2cc5@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=9d57&sni=dl.google.com&spx=%2Fc3dd3eb1b0dd170#4Sarina-4bb0c32a84 | 188ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@pqhinet.lajichang.xyz:2053?allowInsecure=1&sni=bing.com&type=tcp#4Kian-4337cf08a9 | 198ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@tvhinet.lajichang.xyz:2053?sni=bing.com&allowInsecure=1#trojan-2181582142 | 204ms
-trojan://pu0149u56dhl4t43@shop.raadshop.bond:8447?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&mode=auto&path=%2F1d236330ba&pbk=XriFROPBSExFRv1woiPKt6tmBn1AW8UPSVnk6jqG1Rk&security=reality&sid=5200238f5ec02cd0&sni=dl.google.com&spx=%2Ff87520c3783261d&type=xhttp&x_padding_bytes=100-1000#@OutlineReleasedKey | 229ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33035?allowInsecure=1&sni=bing.com&type=tcp#4FreeIran-9842d58ec7 | 231ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33028?sni=bing.com&allowInsecure=1#trojan-2181582145 | 240ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33030?allowInsecure=1&sni=bing.com&type=tcp#4Sarina-affe869040 | 240ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33011?allowInsecure=1&sni=bing.com&type=tcp#4FreeIran-bc417f7c51 | 275ms
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33027?sni=bing.com&allowInsecure=1#trojan-2181582146 | 305ms
-trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@www.speedtest.net:80/?type=tcp&security=tls#14ms
+trojan://0e681470-6845-11f1-8364-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&amp;security=tls&amp;insecure=0&amp;host=usa.test3.net&amp;type=ws&amp;allowInsecure=0&amp;sni=usa.test3.net#[118][US][0][TROJAN][None][prrofile_purple][2026-06-14][2026-12-19 02:54] | 20ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@86.53.183.165:2053?sni=bing.com&allowInsecure=1#trojan-2188151925 | 131ms
+trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443/?type=tcp&security=tls&sni=Speedtest.net#%F0%9F%87%B3%F0%9F%87%B1NL-51.158.146.183-8278 | 156ms
+trojan://Masir_Sefid@188.213.130.212:443?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=%2FzyKRb3NaP9Ee0j4&type=tcp&sni=store.steampowered.com&sid=6ced01fc4aa417#4Kian-91c39fde46 | 167ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@pqhinet.lajichang.xyz:2053?security=tls&sni=bing.com&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%20%28Taiwan%29%2002%20%28%E5%AE%B6%E5%AE%BD%29%20-%20aceo | 193ms
+trojan://pu0149u56dhl4t43@shop.raadshop.bond:8447?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&mode=auto&path=%2F1d236330ba&pbk=XriFROPBSExFRv1woiPKt6tmBn1AW8UPSVnk6jqG1Rk&security=reality&sid=5200238f5ec02cd0&sni=dl.google.com&spx=%2Ff87520c3783261d&type=xhttp&x_padding_bytes=100-1000#@OutlineReleasedKey | 208ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@tvhinet.lajichang.xyz:2053?sni=bing.com&allowInsecure=1#trojan-2181582142 | 214ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33028?sni=bing.com&allowInsecure=1#trojan-2181582145 | 262ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33035?allowInsecure=1&sni=bing.com&type=tcp#trojan-2181582144 | 264ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33030?allowInsecure=1&sni=bing.com&type=tcp#trojan-2181582139 | 273ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33011?allowInsecure=1&sni=bing.com&type=tcp#trojan-2181582141 | 287ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33027?sni=bing.com&allowInsecure=1#trojan-2181582146 | 316ms
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33008?sni=bing.com&allowInsecure=1#trojan-2181582143 | 412ms
+trojan://11db5e3b2c07473e989a8443d2dcab0e@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=eeb4eac34a&sni=dl.google.com&spx=%2F309df07f3b8d04e#4Sarina-8bfd82746b | 523ms
+trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@www.speedtest.net:80/?type=tcp&security=tls#8ms
